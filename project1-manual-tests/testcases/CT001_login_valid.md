@@ -23,7 +23,7 @@ Validar se o site permite o login quando usuário insere credenciais válidas.
 2. Inserir **username**: `standard_user`.
 3. Inserir **password**: `secret_sauce`.
 4. Clicar em **login**.
-5. Sistema redireciona para página de produtos.
+5. Verificar se o sistema redireciona para página de produtos.
 
 ---
 
