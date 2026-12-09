@@ -35,8 +35,8 @@ credenciais válidas: `standard_user` / `secret_sauce`.
 | Código | Descrição Resumida | Prioridade |
 |:-------|:-------------------|:-----------|
 | CT001 | Login com credênciais válidas | Alta |
-| CT002 | Login com senha incorreta | Alta |
-| CT003 | Login com campos vazios | Média |
+| CT002 | Login com senha inválida | Alta |
+| CT003 | Login com username vazio | Média |
 | CT004 | Login com usuário bloqueado | Média |
 | CT005 | Login sem senha | Média |
 | CT006 | Login com usuário inexistente | Alta |
